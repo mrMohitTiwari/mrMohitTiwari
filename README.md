@@ -13,5 +13,5 @@ C++ · Python · DSA · Git · React · JavaScript
 
 ## Profiles
 - Codeforces: mt0988145
-- LeetCode: [your handle]
+- LeetCode: https://leetcode.com/u/mt0988145/
 - LinkedIn: in/mohit-tiwari-ba5451229
